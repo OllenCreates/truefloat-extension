@@ -28,7 +28,7 @@ html[data-tf-recs]
   > .container
   > .grid-history
   > .header
-  mat-button-toggle:not(.mat-button-toggle-checked, :focus-within):has(.new-badge) {
+  mat-button-toggle:not(.mat-button-toggle-checked, :focus-within):is(:has(.new-badge), .ng-star-inserted) {
   position: absolute;
   width: 1px;
   height: 1px;

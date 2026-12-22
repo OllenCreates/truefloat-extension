@@ -1,4 +1,4 @@
-// TrueFloat 1.1.5: popup.js, built from src/settings.js, src/popup.js, src/popup-note.js.
+// TrueFloat 1.1.6: popup.js, built from src/settings.js, src/popup.js, src/popup-note.js.
 (() => {
 'use strict';
 // ---- src/settings.js
@@ -228,12 +228,12 @@ reset.focus();
 }
 // ---- src/popup-note.js
 const NEWS = {
-version: '1.1.5',
-title: 'Fade % filter and buy orders for pattern tiers',
+version: '1.1.6',
+title: "Item pictures fixed after CSFloat's update",
 points: [
-'Fade % filter in the toolbar, with 90+, 95+ and 98+',
-'Buy orders for a whole pattern tier in one go',
-"Each buy order's float and seed rules under its price",
+'Each item shows once again, not twice',
+'Hide Recommendations works again',
+'Floats with a rank stay on one line',
 ],
 };
 const ASK_AFTER = 7 * 864e5;

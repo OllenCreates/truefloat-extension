@@ -26,6 +26,7 @@ html[data-tf-shots] item-card app-item-image-actions :is([data-tf-has~='shot'], 
   position: relative;
 }
 
+html[data-tf-shots] item-card [data-tf-has~='shot'] > app-item-render,
 html[data-tf-shots] item-card img:is([data-tf-has~='under'], img.tf-shot[data-tf-loaded] *) {
   visibility: hidden;
 }
