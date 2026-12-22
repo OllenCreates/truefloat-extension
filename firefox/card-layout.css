@@ -43,6 +43,12 @@ html[data-tf-wear] item-card span.tf-wear {
   vertical-align: 1px;
 }
 
+@container (max-width: 221.5px) {
+  html[data-tf-wear] item-card .text-info > .wear:has(> .rank) > span.tf-wear {
+    display: none;
+  }
+}
+
 html[data-tf-wear] item-card .text-info:has(> .wear > span.tf-wear:hover) {
   overflow: visible;
 }

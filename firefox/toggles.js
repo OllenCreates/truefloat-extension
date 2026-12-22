@@ -1,4 +1,4 @@
-// TrueFloat 1.1.5: toggles.js, built from src/settings.js, src/premium-plain.js, src/premium-store.js, src/prices-window.js, src/prices-port.js, src/prices-net-port.js, src/collection-price-port.js, src/catalog-ask.js, src/tradeup-ask.js, src/toggles.js, src/discord-bar.js.
+// TrueFloat 1.1.6: toggles.js, built from src/settings.js, src/premium-plain.js, src/premium-store.js, src/prices-window.js, src/prices-port.js, src/prices-net-port.js, src/collection-price-port.js, src/catalog-ask.js, src/tradeup-ask.js, src/toggles.js, src/discord-bar.js.
 (() => {
 'use strict';
 // ---- src/settings.js
